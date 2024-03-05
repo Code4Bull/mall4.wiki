@@ -8,6 +8,9 @@ Welcome to the mall4 wiki!
 ## 注册多个微服务
 
 ## 启动 mysql
+先找到dockerfile目录 `/mydata/docker/dockerfile` 下执行
+`docker build -t my-mysql .`
+
 `docker run -d -p 3306:3306 --privileged=true -v /mydata/mysql/log:/var/log/mysql -v /mydata/mysql/data:/var/lib/mysql -v /mydata/mysql/conf:/etc/mysql/conf.d -e MYSQL_ROOT_PASSWORD=xxxx --name mysql mysql:5.7`
 
 
