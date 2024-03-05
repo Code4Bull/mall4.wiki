@@ -1,5 +1,3 @@
-Welcome to the mall4 wiki!
-
 # 服务启动
 
 ## 启动 nacos 
